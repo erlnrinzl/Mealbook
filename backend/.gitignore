@@ -1,0 +1,20 @@
+bin/
+obj/
+
+# Visual Studio / Rider artifacts
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Build and publish outputs
+publish/
+artifacts/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
